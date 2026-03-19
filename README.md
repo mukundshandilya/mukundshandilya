@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I’m a Backend Engineer
 
-<!--
-**mukundshandilya/mukundshandilya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on distributed backend systems and cloud-native services, mainly on AWS.
 
-Here are some ideas to get you started:
+My experience includes building microservices, asynchronous workflows, and integration-heavy systems using Java and Node.js. I’m particularly interested in reliability, system design, and scalable backend architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focusing on:
+- Java concurrency and backend fundamentals
+- AWS architecture and system design
+- Building production-grade backend services
+
+## Tech Stack
+- Java, Node.js (TypeScript)
+- AWS (Lambda, ECS, SQS, SNS, API Gateway, SES, S3)
+- Microservices, Event-driven systems
+- MongoDB
+
+## What I’m Working On
+- Notification Service (Java + AWS)
+- Exploring async workflows and reliability patterns
+
+## Interests
+- Backend architecture
+- Distributed systems
+- Debugging production issues
