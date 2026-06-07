@@ -1,8 +1,9 @@
-## Hi, I’m a Backend Engineer
+## Hi, I'm Mukund,
+Backend Engineer focused on Distributed Systems, Cloud-Native Services, and AWS
 
-I work on distributed backend systems and cloud-native services, mainly on AWS.
+I build backend systems and cloud-native services with a focus on reliability, asynchronous workflows, and enterprise integrations on AWS.
 
-My experience includes building microservices, asynchronous workflows, and integration-heavy systems using Java and Node.js. I’m particularly interested in reliability, system design, and scalable backend architecture.
+My experience includes building microservices, asynchronous workflows, and integration-heavy backend systems using Java and Node.js. I'm particularly interested in reliability, system design, and scalable backend architecture.
 
 Currently focusing on:
 - Java concurrency and backend fundamentals
@@ -12,12 +13,13 @@ Currently focusing on:
 ## Tech Stack
 - Java, Node.js (TypeScript)
 - AWS (Lambda, ECS, SQS, SNS, API Gateway, SES, S3)
-- Microservices, Event-driven systems
+- Microservices, Temporal Workflows, Event-Driven Systems
 - MongoDB
 
 ## What I’m Working On
 - Notification Service (Java + AWS)
-- Exploring async workflows and reliability patterns
+- System Design Notes Repository
+- Exploring asynchronous workflows, retries, and reliability patterns
 
 ## Interests
 - Backend architecture
