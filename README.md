@@ -21,6 +21,13 @@ Currently focusing on:
 - System Design Notes Repository
 - Exploring asynchronous workflows, retries, and reliability patterns
 
+## Previous Enterprise Contributions
+
+Prior to my current GitHub profile, I contributed to enterprise backend tooling using a separate company GitHub account.
+
+Notable public contribution:
+• NuoDB Migration Tools (https://github.com/nuodb/migration-tools)
+
 ## Interests
 - Backend architecture
 - Distributed systems
