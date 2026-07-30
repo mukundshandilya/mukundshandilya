@@ -23,7 +23,9 @@ Currently focusing on:
 
 ## Previous Enterprise Contributions
 
-Prior to my current GitHub profile, I contributed to enterprise backend tooling using a separate company GitHub account.
+Earlier in my career, I contributed to enterprise backend tooling using my company GitHub account.
+The repository remains publicly available and reflects contributions made during my time at Masthaka Technologies.
+
 
 Notable public contribution:
 • NuoDB Migration Tools (https://github.com/nuodb/migration-tools)
