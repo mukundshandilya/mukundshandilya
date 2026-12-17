@@ -73,13 +73,36 @@ Website: [calcwise.co.in](https://calcwise.co.in)
 - Splunk
 - GitHub Copilot
 
-## Professional Experience — Public Engineering Contribution
+## Professional Experience
 
-Earlier in my career, I contributed to enterprise backend tooling using my company GitHub account while working at Masthaka Technologies. The following public repository provides a tangible example of that work:
+### Wipro Ltd. — Technical Lead / Senior Backend Engineer
+**HP Managed Print Services (MPS) engagement | Bangalore | May 2019 – October 2026**
 
-- **NuoDB Migration Tools:** [github.com/nuodb/migration-tools](https://github.com/nuodb/migration-tools)
+Worked on backend engineering and distributed services for HP's global Managed Print Services platform.
 
-This is a public project contribution from my professional experience; it is not presented as a personal project or as sole authorship.
+- Owned architecture and end-to-end delivery of distributed backend microservices supporting enterprise workflows.
+- Designed AWS-based cloud-native services using ECS, Lambda, API Gateway, and SQS/SNS for asynchronous processing and service integration.
+- Developed backend services and REST APIs using Java and Node.js for integration-heavy workflows.
+- Collaborated with product and upstream teams to deliver business-critical capabilities, with a focus on production reliability and operational resilience.
+- Contributed to performance tuning and asynchronous processing improvements; the project outcomes documented in my resume include **99.9%+ production uptime**, **~30% shorter deployment cycles**, and **~20% lower backend processing latency**.
+- Led and mentored a team of six engineers, supporting delivery, engineering practices, and code quality.
+- Introduced GitHub Copilot into development workflows to support developer productivity.
+
+Learn more about the client service offering: [HP Managed Print Services](https://www.hp.com/in-en/services/workforce-solutions/document-printing/managed-print-services.html)
+
+*The HP link describes the public service offering; it is not a link to proprietary project code or a public record of my individual contributions.*
+
+### Masthaka Technologies — Software Engineer
+**Bangalore | September 2014 – January 2017**
+
+- Contributed to **NuoDB Migration Tools**, a public enterprise database migration project.
+- Built AdviceGrid and NuoDB Storefront demo platforms using Core Java and Spring Boot.
+
+Public project: [NuoDB Migration Tools](https://github.com/nuodb/migration-tools)
+
+### Earlier Experience
+- **Comtism Solution Pvt. Ltd. — Software Engineer** | August 2017 – May 2019
+- **MaaMento — Software Engineer** | February 2017 – August 2017
 
 ## Currently Exploring
 
