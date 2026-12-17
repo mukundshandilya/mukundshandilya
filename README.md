@@ -1,36 +1,93 @@
-## Hi, I'm Mukund,
-Backend Engineer focused on Distributed Systems, Cloud-Native Services, and AWS
+# Hi, I'm Mukund 👋
 
-I build backend systems and cloud-native services with a focus on reliability, asynchronous workflows, and enterprise integrations on AWS.
+### Senior Backend Engineer | Technical Lead | Distributed Systems & Cloud Architecture
 
-My experience includes building microservices, asynchronous workflows, and integration-heavy backend systems using Java and Node.js. I'm particularly interested in reliability, system design, and scalable backend architecture.
+**Enterprise-Grade Engineering + Modern AI-Enabled Backend Systems**
 
-Currently focusing on:
-- Java concurrency and backend fundamentals
-- AWS architecture and system design
-- Building production-grade backend services
+I design and build reliable backend systems, cloud-native services, and distributed workflows, with a focus on scalability, operational resilience, and integration-heavy enterprise platforms.
 
-## Tech Stack
-- Java, Node.js (TypeScript)
-- AWS (Lambda, ECS, SQS, SNS, API Gateway, SES, S3)
-- Microservices, Temporal Workflows, Event-Driven Systems
+My engineering background spans **Java and Spring Boot**, **Node.js and TypeScript**, and **AWS**. I bring an enterprise engineering foundation to modern backend development: thoughtful API and service design, asynchronous processing, persistence, observability, failure handling, and pragmatic architecture decisions.
+
+I enjoy working as a hands-on technical leader—translating business requirements into engineering designs, solving complex backend problems, reviewing implementation trade-offs, and helping teams deliver maintainable systems.
+
+---
+
+## Engineering Focus
+
+| Area | Focus |
+|---|---|
+| **Backend Engineering** | Java, Spring Boot, Node.js, TypeScript, REST APIs, microservices |
+| **Cloud & Distributed Systems** | AWS, event-driven architecture, asynchronous processing, resilient service integration |
+| **Workflow Orchestration** | Temporal workflows, durable execution patterns, retries, and failure handling |
+| **Data & Persistence** | PostgreSQL, MongoDB, Spring Data JPA, relational data modelling |
+| **Engineering Practices** | API design, clean architecture, debugging, observability, testing, code reviews |
+| **Emerging Interests** | Applied GenAI, LLM integrations, retrieval-augmented generation (RAG), and AI-enabled backend workflows |
+
+## How I Approach Engineering
+
+- **Reliability first:** design for timeouts, retries, duplicate delivery, partial failure, and recovery—not only the happy path.
+- **Pragmatic architecture:** choose patterns and technologies based on system constraints, operational cost, and long-term maintainability.
+- **Clear ownership:** connect requirements, design, implementation, testing, deployment, and production support.
+- **Hands-on technical leadership:** stay close to code while supporting design discussions, reviews, and engineering direction.
+- **Continuous learning:** strengthen core backend fundamentals while exploring how AI capabilities can be integrated responsibly into production systems.
+
+## Selected Work & Projects
+
+### Notification Service
+A Java and Spring Boot backend project exploring reliable, asynchronous email notification processing.
+
+**Focus areas:** REST APIs, validation, PostgreSQL persistence, idempotency, service-layer design, and error handling.
+
+Repository: [notification-service](https://github.com/mukundshandilya/notification-service)
+
+### DecoderStack
+An AI-enabled backend/API platform concept focused on providing a structured way to integrate and orchestrate AI capabilities.
+
+### CalcWise
+A live utility-focused web product, built around practical calculators and accessible user experiences.
+
+Website: [calcwise.co.in](https://calcwise.co.in)
+
+> These projects represent hands-on product and engineering work at different stages of development. Their scope and maturity should be understood from the individual repositories and live product.
+
+## Technology
+
+**Languages & Frameworks**
+- Java, Spring Boot
+- JavaScript, Node.js, TypeScript
+
+**Cloud & Architecture**
+- AWS: Lambda, ECS, SQS, SNS, API Gateway, SES, S3
+- Microservices, distributed systems, event-driven architecture
+- Asynchronous workflows and Temporal
+
+**Data**
+- PostgreSQL
 - MongoDB
+- Spring Data JPA
 
-## What I’m Working On
-- Notification Service (Java + AWS)
-- System Design Notes Repository
-- Exploring asynchronous workflows, retries, and reliability patterns
+**Tools & Engineering**
+- Git, GitHub
+- Splunk
+- GitHub Copilot
 
-## Previous Enterprise Contributions
+## Enterprise Engineering Contributions
 
-Earlier in my career, I contributed to enterprise backend tooling using my company GitHub account.
-The repository remains publicly available and reflects contributions made during my time at Masthaka Technologies.
+Earlier in my career, I contributed to enterprise backend tooling using my company GitHub account. One publicly available example is the NuoDB Migration Tools repository, associated with my work at Masthaka Technologies.
 
+- [NuoDB Migration Tools](https://github.com/nuodb/migration-tools)
 
-Notable public contribution:
-• NuoDB Migration Tools (https://github.com/nuodb/migration-tools)
+## Currently Exploring
 
-## Interests
-- Backend architecture
-- Distributed systems
-- Debugging production issues
+- Advanced Java concurrency and JVM-level backend fundamentals
+- AWS architecture, reliability, and system design
+- Production-oriented backend patterns through hands-on projects
+- Applied GenAI patterns for backend systems, including LLM APIs, structured outputs, RAG, and workflow integration
+
+## Let's Connect
+
+I'm interested in conversations around backend engineering, distributed systems, cloud architecture, technical leadership, and building dependable software.
+
+---
+
+*Build reliable systems. Keep learning. Stay hands-on.*
