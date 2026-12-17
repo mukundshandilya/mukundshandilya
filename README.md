@@ -25,6 +25,9 @@ Earlier, I contributed to enterprise Java development at Masthaka Technologies, 
 ### Currently exploring
 Java concurrency, AWS architecture and system design, and practical applications of GenAI in backend systems.
 
+### Connect
+[LinkedIn](https://www.linkedin.com/in/shandilyamukund/)
+
 ---
 
 *Interested in backend engineering, distributed systems, cloud architecture, and hands-on technical leadership.*
