@@ -16,7 +16,7 @@ I build reliable backend services and cloud-native systems, with experience acro
 - **[Notification Service](https://github.com/mukundshandilya/notification-service)** — Java and Spring Boot project focused on asynchronous notification processing.
 
 ### Professional background
-Currently most recently worked as a **Technical Lead / Senior Backend Engineer at Wipro**, on the **HP Managed Print Services** engagement (May 2019 – October 2026), building and delivering enterprise backend services.
+Spent **7+ years at Wipro (May 2019 – October 2026)** as a **Technical Lead / Senior Backend Engineer**, working on the **HP Managed Print Services** engagement and delivering enterprise backend services.
 
 [Learn about HP Managed Print Services](https://www.hp.com/in-en/services/workforce-solutions/document-printing/managed-print-services.html)
 
