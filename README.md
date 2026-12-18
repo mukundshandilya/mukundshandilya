@@ -16,11 +16,9 @@ I build reliable backend services and cloud-native systems, with experience acro
 - **[Notification Service](https://github.com/mukundshandilya/notification-service)** — Java and Spring Boot project focused on asynchronous notification processing.
 
 ### Professional background
-Spent **7+ years at Wipro (May 2019 – October 2026)** as a **Technical Lead / Senior Backend Engineer**, working on the **HP Managed Print Services** engagement and delivering enterprise backend services.
+Experience in enterprise backend engineering and technical leadership, building cloud-native services, distributed systems, and integration-heavy platforms.
 
-[Learn about HP Managed Print Services](https://www.hp.com/in-en/services/workforce-solutions/document-printing/managed-print-services.html)
-
-Earlier, I contributed to enterprise Java development at Masthaka Technologies, including the public [NuoDB Migration Tools](https://github.com/nuodb/migration-tools) project.
+Public contribution: [NuoDB Migration Tools](https://github.com/nuodb/migration-tools).
 
 ### Currently exploring
 Java concurrency, AWS architecture and system design, and practical applications of GenAI in backend systems.
