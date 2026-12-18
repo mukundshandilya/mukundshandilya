@@ -10,10 +10,12 @@ I build reliable backend services and cloud-native systems, with experience acro
 - **Architecture:** Distributed systems, event-driven services, asynchronous processing, Temporal
 - **Data & Tools:** PostgreSQL, MongoDB, Git, Splunk
 
-### Selected projects
-- **[DecoderStack](https://decoderstack.com)** — AI platform/API project exploring controlled and reliable AI integration.
-- **[CalcWise](https://calcwise.co.in)** — Practical online calculators and utilities.
-- **[Notification Service](https://github.com/mukundshandilya/notification-service)** — Java and Spring Boot project focused on asynchronous notification processing.
+### Independent Projects & Exploration
+A few things I build and explore independently in my own time:
+
+- **[DecoderStack](https://decoderstack.com)** — Exploring controlled and reliable integration of AI capabilities through an API platform.
+- **[CalcWise](https://calcwise.co.in)** — A practical web product featuring calculators and financial utilities.
+- **[Notification Service](https://github.com/mukundshandilya/notification-service)** — A Java and Spring Boot project exploring asynchronous notification processing and backend reliability.
 
 ### Professional background
 Experience in enterprise backend engineering and technical leadership, building cloud-native services, distributed systems, and integration-heavy platforms.
